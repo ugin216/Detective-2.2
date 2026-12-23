@@ -827,6 +827,11 @@ function exportStoryText() {
   const full = `${state.dossier ? state.dossier.title : 'Хроника дела'} (${state.seedCode})\n\n` + state.fullLog.join('\n\n');
   navigator.clipboard.writeText(full).then(() => alert('Весь текст расследования скопирован в буфер обмена.'));
 }
+ if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
 </script>
 </body>
 </html>
