@@ -13,7 +13,7 @@ V2.2 <!DOCTYPE html>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; font-style: normal !important; }
   body { background-color: #1B2431; color: #D8DEE9; font-size: 16px; line-height: 1.6; display: flex; flex-direction: column; height: 100dvh; overflow: hidden; }
-  header { background-color: #161E29; padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #8F9BA8; flex-shrink: 0; gap: 8px; }
+  header { background-color: #161E29; padding: calc(12px + env(safe-area-inset-top)) 14px 12px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: #8F9BA8; flex-shrink: 0; gap: 8px; }
   #loc-display { color: #6C7A89; font-size: 13px; text-align: center; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .menu-btn { background: none; border: none; color: #ECEFF4; font-size: 22px; cursor: pointer; padding: 2px 6px; line-height: 1; }
   .screen { position: fixed; inset: 0; background-color: #1B2431; z-index: 30; padding: 22px 16px 32px; overflow-y: auto; display: none; flex-direction: column; gap: 14px; }
